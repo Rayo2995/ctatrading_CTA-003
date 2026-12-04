@@ -1,6 +1,6 @@
 {
-  "capital_disponible": 1917.7800000000009,
-  "semana_actual": 14,
+  "capital_disponible": 1755.6400000000008,
+  "semana_actual": 15,
   "historial": [
     {
       "semana": 1,
@@ -122,7 +122,7 @@
           "precio_compra_referencia": 114.11
         }
       ],
-      "evaluado_hit_rate": false
+      "evaluado_hit_rate": true
     },
     {
       "semana": 10,
@@ -192,12 +192,25 @@
         }
       ],
       "evaluado_hit_rate": false
+    },
+    {
+      "semana": 15,
+      "fecha": "2026-12-04",
+      "ordenes": [
+        {
+          "ticker": "GDX",
+          "cantidad": 2,
+          "precio_compra_referencia": 81.07
+        }
+      ],
+      "evaluado_hit_rate": false
     }
   ],
   "capital_maximo_historico": 10199.86,
   "circuit_breaker_activo": false,
   "hit_rate_historico": [
     0.25,
+    0.0,
     0.0
   ],
   "posiciones": {
@@ -206,6 +219,6 @@
     "TSM": 2,
     "NEM": 19,
     "XLE": 12,
-    "GDX": 20
+    "GDX": 22
   }
 }
