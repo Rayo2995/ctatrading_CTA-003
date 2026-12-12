@@ -1,6 +1,6 @@
 {
-  "capital_disponible": 1755.6400000000008,
-  "semana_actual": 15,
+  "capital_disponible": 1549.250000000001,
+  "semana_actual": 16,
   "historial": [
     {
       "semana": 1,
@@ -144,7 +144,7 @@
           "precio_compra_referencia": 111.8
         }
       ],
-      "evaluado_hit_rate": false
+      "evaluado_hit_rate": true
     },
     {
       "semana": 11,
@@ -204,6 +204,23 @@
         }
       ],
       "evaluado_hit_rate": false
+    },
+    {
+      "semana": 16,
+      "fecha": "2026-12-12",
+      "ordenes": [
+        {
+          "ticker": "NVDA",
+          "cantidad": 1,
+          "precio_compra_referencia": 127.53
+        },
+        {
+          "ticker": "GDX",
+          "cantidad": 1,
+          "precio_compra_referencia": 78.86
+        }
+      ],
+      "evaluado_hit_rate": false
     }
   ],
   "capital_maximo_historico": 10199.86,
@@ -211,14 +228,15 @@
   "hit_rate_historico": [
     0.25,
     0.0,
+    0.0,
     0.0
   ],
   "posiciones": {
-    "NVDA": 9,
+    "NVDA": 10,
     "005930.KS": 4,
     "TSM": 2,
     "NEM": 19,
     "XLE": 12,
-    "GDX": 22
+    "GDX": 23
   }
 }
